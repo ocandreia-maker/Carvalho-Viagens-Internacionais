@@ -1,0 +1,6 @@
+{
+  "name": "Meridiano — Pacotes de Viagens Internacionais",
+  "description": "Curadoria de pacotes de viagens internacionais com aéreo, hotelaria selecionada e roteiros personalizados para Europa, Ásia e Américas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
